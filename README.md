@@ -6,6 +6,8 @@
 
 Invent a memecoin that does not exist and sell it in a single funny sentence. This entry pitches AutocorrectCoin ($DUCK): a memecoin whose every transaction is legally binding, except the ones your phone autocorrected to "ducking".
 
+The pitch is written verbatim to `entry.txt` by `main.py`, with no network, randomness, or clock involved — the same bytes are produced on every run.
+
 ## Run it
 
 ```sh
